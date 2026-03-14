@@ -1,0 +1,35 @@
+# ──────────────────────────────────────────────────────────────
+# dataset.yaml  —  YOLO format dataset configuration
+# Place this file inside your  final_dataset/  folder.
+# ──────────────────────────────────────────────────────────────
+
+# Path to the root of the dataset folder.
+# Use an absolute path or a path relative to where train.py is run.
+path: final_dataset        # <-- EDIT if your folder is in a different location
+
+# Image directories (relative to 'path' above)
+train: images/train
+val:   images/val
+
+# ──────────────────────────────────────────────────────────────
+#  CLASS NAMES
+#  Edit this list to match the animals in YOUR dataset.
+#  The order must match the label indices in your .txt files.
+#  Example (5 common road animals):
+# ──────────────────────────────────────────────────────────────
+nc: 5        # total number of classes
+
+names:
+  0: deer
+  1: dog
+  2: cat
+  3: cow
+  4: boar
+
+# ──────────────────────────────────────────────────────────────
+# NOTES:
+#   - Add or remove classes to match your own labels.
+#   - 'nc' must equal the number of entries in 'names'.
+#   - Label .txt files use integer indices (0, 1, 2 …) matching
+#     the order above.
+# ──────────────────────────────────────────────────────────────
